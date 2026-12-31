@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-30T03:14:54.334119+00:00",
+  "generated_at": "2026-12-31T03:24:42.516055+00:00",
   "repos": {
     "OmarMusayev/Adneural": {
       "all_time": {
-        "clones": 325,
+        "clones": 327,
         "views": 80
       },
       "clones": [
@@ -1285,6 +1285,11 @@
         {
           "count": 1,
           "date": "2026-12-28",
+          "uniques": 1
+        },
+        {
+          "count": 2,
+          "date": "2026-12-29",
           "uniques": 1
         }
       ],
@@ -2898,6 +2903,13 @@
           "open_issues": 2,
           "stars": 6,
           "watchers": 6
+        },
+        {
+          "date": "2026-12-31",
+          "forks": 0,
+          "open_issues": 2,
+          "stars": 6,
+          "watchers": 6
         }
       ],
       "languages": [
@@ -2933,17 +2945,17 @@
         "language": "TypeScript",
         "open_issues": 2,
         "pushed_at": "2026-08-21T19:48:08Z",
-        "snap_date": "2026-12-30",
+        "snap_date": "2026-12-31",
         "stars": 6,
         "subscribers": 0,
         "watchers": 6
       },
       "paths": [
         {
-          "count": 6,
+          "count": 5,
           "path": "/OmarMusayev/Adneural",
           "title": "Overview",
-          "uniques": 6
+          "uniques": 5
         }
       ],
       "referrers": [
@@ -4234,13 +4246,18 @@
           "count": 0,
           "date": "2026-12-28",
           "uniques": 0
+        },
+        {
+          "count": 0,
+          "date": "2026-12-29",
+          "uniques": 0
         }
       ]
     },
     "OmarMusayev/ai-handwriting-generator": {
       "all_time": {
-        "clones": 797,
-        "views": 463
+        "clones": 798,
+        "views": 465
       },
       "clones": [
         {
@@ -5522,6 +5539,11 @@
           "count": 2,
           "date": "2026-12-28",
           "uniques": 2
+        },
+        {
+          "count": 1,
+          "date": "2026-12-29",
+          "uniques": 1
         }
       ],
       "history": [
@@ -7134,6 +7156,13 @@
           "open_issues": 0,
           "stars": 11,
           "watchers": 11
+        },
+        {
+          "date": "2026-12-31",
+          "forks": 0,
+          "open_issues": 0,
+          "stars": 11,
+          "watchers": 11
         }
       ],
       "languages": [
@@ -7177,7 +7206,7 @@
         "language": "Python",
         "open_issues": 0,
         "pushed_at": "2026-05-14T20:03:18Z",
-        "snap_date": "2026-12-30",
+        "snap_date": "2026-12-31",
         "stars": 11,
         "subscribers": 1,
         "watchers": 11
@@ -8495,12 +8524,17 @@
           "count": 6,
           "date": "2026-12-28",
           "uniques": 2
+        },
+        {
+          "count": 2,
+          "date": "2026-12-29",
+          "uniques": 2
         }
       ]
     },
     "OmarMusayev/cf-reminders": {
       "all_time": {
-        "clones": 10236,
+        "clones": 10256,
         "views": 18
       },
       "clones": [
@@ -9728,6 +9762,11 @@
           "count": 23,
           "date": "2026-12-28",
           "uniques": 8
+        },
+        {
+          "count": 20,
+          "date": "2026-12-29",
+          "uniques": 7
         }
       ],
       "history": [
@@ -11270,6 +11309,13 @@
           "open_issues": 1,
           "stars": 1,
           "watchers": 1
+        },
+        {
+          "date": "2026-12-31",
+          "forks": 0,
+          "open_issues": 1,
+          "stars": 1,
+          "watchers": 1
         }
       ],
       "languages": [
@@ -11284,8 +11330,8 @@
         "forks": 0,
         "language": "Python",
         "open_issues": 1,
-        "pushed_at": "2026-12-29T23:29:23Z",
-        "snap_date": "2026-12-30",
+        "pushed_at": "2026-12-31T02:34:38Z",
+        "snap_date": "2026-12-31",
         "stars": 1,
         "subscribers": 0,
         "watchers": 1
@@ -12531,12 +12577,17 @@
           "count": 0,
           "date": "2026-12-28",
           "uniques": 0
+        },
+        {
+          "count": 0,
+          "date": "2026-12-29",
+          "uniques": 0
         }
       ]
     },
     "OmarMusayev/github-tracker": {
       "all_time": {
-        "clones": 3729,
+        "clones": 3738,
         "views": 17
       },
       "clones": [
@@ -13814,6 +13865,11 @@
           "count": 7,
           "date": "2026-12-28",
           "uniques": 4
+        },
+        {
+          "count": 9,
+          "date": "2026-12-29",
+          "uniques": 5
         }
       ],
       "history": [
@@ -15426,6 +15482,13 @@
           "open_issues": 0,
           "stars": 0,
           "watchers": 0
+        },
+        {
+          "date": "2026-12-31",
+          "forks": 0,
+          "open_issues": 0,
+          "stars": 0,
+          "watchers": 0
         }
       ],
       "languages": [
@@ -15440,8 +15503,8 @@
         "forks": 0,
         "language": "Python",
         "open_issues": 0,
-        "pushed_at": "2026-12-29T04:33:17Z",
-        "snap_date": "2026-12-30",
+        "pushed_at": "2026-12-30T03:14:55Z",
+        "snap_date": "2026-12-31",
         "stars": 0,
         "subscribers": 0,
         "watchers": 0
@@ -16737,13 +16800,18 @@
           "count": 0,
           "date": "2026-12-28",
           "uniques": 0
+        },
+        {
+          "count": 0,
+          "date": "2026-12-29",
+          "uniques": 0
         }
       ]
     },
     "OmarMusayev/puzzlesolver": {
       "all_time": {
         "clones": 103,
-        "views": 1322
+        "views": 1331
       },
       "clones": [
         {
@@ -18024,6 +18092,11 @@
         {
           "count": 0,
           "date": "2026-12-28",
+          "uniques": 0
+        },
+        {
+          "count": 0,
+          "date": "2026-12-29",
           "uniques": 0
         }
       ],
@@ -19637,6 +19710,13 @@
           "open_issues": 0,
           "stars": 9,
           "watchers": 9
+        },
+        {
+          "date": "2026-12-31",
+          "forks": 2,
+          "open_issues": 0,
+          "stars": 9,
+          "watchers": 9
         }
       ],
       "languages": [
@@ -19652,29 +19732,29 @@
         "language": "Jupyter Notebook",
         "open_issues": 0,
         "pushed_at": "2023-08-03T23:59:41Z",
-        "snap_date": "2026-12-30",
+        "snap_date": "2026-12-31",
         "stars": 9,
         "subscribers": 1,
         "watchers": 9
       },
       "paths": [
         {
-          "count": 67,
+          "count": 74,
           "path": "/OmarMusayev/puzzlesolver",
           "title": "Overview",
-          "uniques": 55
+          "uniques": 62
         },
         {
-          "count": 4,
+          "count": 5,
           "path": "/OmarMusayev/puzzlesolver/blob/main/puzzles.ipynb",
           "title": "/blob/main/puzzles.ipynb",
-          "uniques": 4
+          "uniques": 5
         },
         {
-          "count": 1,
+          "count": 2,
           "path": "/OmarMusayev/puzzlesolver/blob/main/README.md",
           "title": "/blob/main/README.md",
-          "uniques": 1
+          "uniques": 2
         },
         {
           "count": 1,
@@ -19703,9 +19783,9 @@
       ],
       "referrers": [
         {
-          "count": 55,
+          "count": 60,
           "referrer": "Google",
-          "uniques": 48
+          "uniques": 53
         },
         {
           "count": 2,
@@ -20999,13 +21079,18 @@
           "count": 12,
           "date": "2026-12-28",
           "uniques": 11
+        },
+        {
+          "count": 9,
+          "date": "2026-12-29",
+          "uniques": 7
         }
       ]
     },
     "OmarMusayev/terminaltui": {
       "all_time": {
-        "clones": 1970,
-        "views": 962
+        "clones": 1975,
+        "views": 969
       },
       "clones": [
         {
@@ -22286,6 +22371,11 @@
         {
           "count": 7,
           "date": "2026-12-28",
+          "uniques": 4
+        },
+        {
+          "count": 5,
+          "date": "2026-12-29",
           "uniques": 4
         }
       ],
@@ -23899,6 +23989,13 @@
           "open_issues": 0,
           "stars": 39,
           "watchers": 39
+        },
+        {
+          "date": "2026-12-31",
+          "forks": 1,
+          "open_issues": 0,
+          "stars": 39,
+          "watchers": 39
         }
       ],
       "languages": [
@@ -23938,16 +24035,16 @@
         "language": "TypeScript",
         "open_issues": 0,
         "pushed_at": "2026-11-11T22:14:02Z",
-        "snap_date": "2026-12-30",
+        "snap_date": "2026-12-31",
         "stars": 39,
         "subscribers": 3,
         "watchers": 39
       },
       "npm": {
-        "all_time": 5440,
+        "all_time": 5461,
         "created_at": "2026-03-23T03:04:44.365Z",
-        "d30": 510,
-        "d7": 108,
+        "d30": 529,
+        "d7": 128,
         "daily": [
           {
             "date": "2026-03-23",
@@ -25075,10 +25172,14 @@
           },
           {
             "date": "2026-12-29",
-            "downloads": 0
+            "downloads": 21
           },
           {
             "date": "2026-12-30",
+            "downloads": 0
+          },
+          {
+            "date": "2026-12-31",
             "downloads": 0
           }
         ],
@@ -25103,6 +25204,12 @@
         },
         {
           "count": 2,
+          "path": "/OmarMusayev/terminaltui/blob/main/claude/prompt.md",
+          "title": "/blob/main/claude/prompt.md",
+          "uniques": 2
+        },
+        {
+          "count": 2,
           "path": "/OmarMusayev/terminaltui/issues",
           "title": "/issues",
           "uniques": 2
@@ -25114,6 +25221,18 @@
           "uniques": 2
         },
         {
+          "count": 2,
+          "path": "/OmarMusayev/terminaltui/tree/main/claude",
+          "title": "/tree/main/claude",
+          "uniques": 2
+        },
+        {
+          "count": 2,
+          "path": "/OmarMusayev/terminaltui/tree/main/claude/examples",
+          "title": "/tree/main/claude/examples",
+          "uniques": 2
+        },
+        {
           "count": 1,
           "path": "/OmarMusayev/terminaltui/blob/main/LICENSE",
           "title": "/blob/main/LICENSE",
@@ -25121,45 +25240,27 @@
         },
         {
           "count": 1,
+          "path": "/OmarMusayev/terminaltui/blob/main/claude/SKILL.md",
+          "title": "/blob/main/claude/SKILL.md",
+          "uniques": 1
+        },
+        {
+          "count": 1,
           "path": "/OmarMusayev/terminaltui/blob/main/claude/SPATIAL-NAVIGATION.md",
           "title": "/blob/main/claude/SPATIAL-NAVIGATION.md",
-          "uniques": 1
-        },
-        {
-          "count": 1,
-          "path": "/OmarMusayev/terminaltui/blob/main/claude/prompt.md",
-          "title": "/blob/main/claude/prompt.md",
-          "uniques": 1
-        },
-        {
-          "count": 1,
-          "path": "/OmarMusayev/terminaltui/blob/main/demos/dashboard/package.json",
-          "title": "/blob/main/demos/dashboard/package.json",
-          "uniques": 1
-        },
-        {
-          "count": 1,
-          "path": "/OmarMusayev/terminaltui/blob/main/demos/dashboard/pages/home.ts",
-          "title": "/blob/main/demos/dashboard/pages/home.ts",
-          "uniques": 1
-        },
-        {
-          "count": 1,
-          "path": "/OmarMusayev/terminaltui/blob/main/demos/dashboard/pages/post.ts",
-          "title": "/blob/main/demos/dashboard/pages/post.ts",
           "uniques": 1
         }
       ],
       "referrers": [
         {
-          "count": 10,
+          "count": 9,
           "referrer": "github.com",
-          "uniques": 9
+          "uniques": 8
         },
         {
-          "count": 6,
+          "count": 7,
           "referrer": "terminaltui.dev",
-          "uniques": 4
+          "uniques": 5
         }
       ],
       "releases": [],
@@ -26443,26 +26544,31 @@
           "count": 9,
           "date": "2026-12-28",
           "uniques": 3
+        },
+        {
+          "count": 7,
+          "date": "2026-12-29",
+          "uniques": 1
         }
       ]
     }
   },
   "totals": {
-    "clones_30d": 1584,
-    "clones_all_time": 17160,
-    "npm_downloads_30d": 510,
-    "npm_downloads_7d": 108,
-    "npm_downloads_all_time": 5440,
+    "clones_30d": 1427,
+    "clones_all_time": 17197,
+    "npm_downloads_30d": 529,
+    "npm_downloads_7d": 128,
+    "npm_downloads_all_time": 5461,
     "npm_packages_count": 1,
     "repo_count": 6,
     "total_forks": 3,
     "total_stars": 66,
     "total_watchers": 5,
-    "unique_cloners_30d": 738,
-    "unique_cloners_all_time": 8387,
+    "unique_cloners_30d": 729,
+    "unique_cloners_all_time": 8405,
     "unique_visitors_30d": 172,
-    "unique_visitors_all_time": 1951,
-    "views_30d": 242,
-    "views_all_time": 2862
+    "unique_visitors_all_time": 1961,
+    "views_30d": 250,
+    "views_all_time": 2880
   }
 }
